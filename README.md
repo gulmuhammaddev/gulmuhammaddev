@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi — I'm Gul Muhammad (gulmuhammaddev)
 
-<!--
-**gulmuhammaddev/gulmuhammaddev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer • Graphics Designer**
 
-Here are some ideas to get you started:
+Hello! I'm Gul Muhammad — a web developer and graphics designer who loves combining design and code to build clean, responsive websites and eye-catching visuals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I do
+- Build responsive websites and web apps using modern front-end tools
+- Design graphics and UI assets for web projects
+- Use Git for version control and Bootstrap for fast, responsive layouts
+
+## 🛠 Skills
+- **Web Development:** HTML5, CSS3, JavaScript, Bootstrap  
+- **Design:** Graphics designing (Figma, Adobe Illustrator, Photoshop)  
+- **Tools:** Git, GitHub, VS Code, npm
+
+## 📚 Currently learning
+- Web & App Development (React.js, Node.js, mobile-responsive patterns)
+
+## 🎓 Course
+- Web and App Development — hands-on course with projects and real-world apps
+
+## 🎯 Goal
+- Become a fully capable **Web Developer** who builds polished, real-world web applications.
+
+## 🌐 Find me
+- GitHub: https://github.com/gulmuhammaddev  
+- Email: your-gulmuhammad3763@gmailg.com
+
+> Let’s build something great — one pixel and one commit at a time.
+
+
